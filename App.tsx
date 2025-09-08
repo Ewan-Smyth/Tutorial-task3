@@ -44,6 +44,9 @@ export default function App() {
               setError("Please enter text into both text boxes!");
             }
           }
+          <Button title='see my greeting' onPress={() => {navigation.navigate('SecoundScreen', {
+        nameSend: userName
+       })
         }/>
       <StatusBar style="auto" />
     </View>
